@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOIA Finance</title>
+    <link rel="stylesheet" href="index.css">
+   
+
+</head>
+<body>
+
+<header>
+    
+    <div class="logo">
+        <img src="logo.png" alt="Logo SOIA Finance" class="logo">
+    </div>
+
+    <h1>💰 SOIA Finance</h1>
+
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#dashboard">Tableau de bord</a></li>
+        <li><a href="#revenus">Revenus</a></li>
+        <li><a href="#depenses">Dépenses</a></li>
+        <li><a href="#epargne">Épargne</a></li>
+        <li><a href="#formation">Formation</a></li>
+    </ul>
+    <li>
+    <a href="presentation.html">Présentation</a>
+</li>
+</nav>
+<section class="presentation-card">
+    <h2>Découvrir SOIA Finance</h2>
+    <p>
+        Découvrez notre vision, nos objectifs, nos services et notre impact
+        dans le développement de la finance digitale au Gabon.
+    </p>
+
+    <a href="presentation.html" class="btn-presentation">
+        VOIR NOTRE PRÉSENTATION
+    </a>
+</section>
+<section class="login">
+
+    <h2>Connexion</h2>
+
+    <form id="loginForm">
+    <input type="text" id="nomUtilisateur" placeholder="Nom complet">
+
+    <input type="email" id="emailUtilisateur" placeholder="Email">
+
+    <input type="password" id="motDePasse" placeholder="Mot de passe">
+
+    <button type="submit">Connexion</button>
+</form>
+
+
+</section>
+
+    <h2>Tableau de Bord</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Revenus</h3>
+            <p id="revenusTotal">0 FCFA</p>
+        </div>
+
+        <div class="card">
+            <h3>Dépenses</h3>
+            <p id="depensesTotal">0 FCFA</p>
+        </div>
+
+        <div class="card">
+            <h3>Solde</h3>
+            <p id="soldeTotal">0 FCFA</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="revenus">
+
+    <h2>Ajouter un revenu</h2>
+
+    <form>
+
+       <input type="text" id="sourceRevenu" placeholder="Source">
+<input type="number" id="montantRevenu" placeholder="Montant">
+
+<button type="button" onclick="ajouterRevenu()">
+    Enregistrer
+</button>
+
+<ul id="listeRevenus"></ul>
+
+    </form>
+
+</section>
+
+<section id="depenses">
+
+    <h2>Ajouter une dépense</h2>
+
+    <form>
+
+       <input type="text" id="categorieDepense" placeholder="Catégorie">
+
+<input type="number" id="montantDepense" placeholder="Montant">
+
+<button type="button" onclick="ajouterDepense()">
+    Enregistrer
+</button>
+
+<ul id="listeDepenses"></ul>
+    </form>
+
+</section>
+
+<section id="epargne">
+
+    <h2>Objectif d'Épargne</h2>
+
+    <div class="objectif">
+
+        <h3>Acheter une voiture</h3>
+
+        <p>300 000 / 1 000 000 FCFA</p>
+
+        <div class="barre">
+            <div class="progress"></div>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="formation">
+
+    <h2>Éducation Financière</h2>
+
+    <div class="cours">
+
+        <h3>Comment faire un budget ?</h3>
+
+        <p>Organisez vos revenus et dépenses mensuelles.</p>
+
+    </div>
+
+    <div class="cours">
+
+        <h3>Pourquoi épargner ?</h3>
+
+        <p>Préparez vos projets futurs et les imprévus.</p>
+
+    </div>
+
+</section>
+<section>
+    <h2>Graphique Financier</h2>
+
+    <canvas id="financeChart"></canvas>
+</section>
+<section>
+
+    <h2>Profil Utilisateur</h2>
+
+    <p>Nom : <span id="profilNom">Non connecté</span></p>
+
+    <p>Email : <span id="profilEmail">Non connecté</span></p>
+
+</section>
+<section>
+
+    <h2>Notifications</h2>
+
+    <ul>
+
+        <li>Votre objectif d'épargne progresse.</li>
+
+        <li>Votre budget transport est presque atteint.</li>
+
+    </ul>
+
+</section>
+
+<footer>
+
+    <p>SOIA Finance © 2026</p>
+
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
